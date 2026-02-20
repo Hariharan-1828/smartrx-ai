@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: smartrx-ai
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+    # Install Tesseract OCR and OpenCV system dependencies
+    nativeDependencies:
+      - tesseract-ocr
+      - tesseract-ocr-eng
+      - libgl1-mesa-glx
+      - libglib2.0-0

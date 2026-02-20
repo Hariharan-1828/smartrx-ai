@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartRx AI – Prescription Reader</title>
+  <meta name="description" content="AI-powered handwritten prescription digitization and medicine guidance system." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+
+  <!-- ── Top Nav ── -->
+  <nav class="topnav">
+    <div class="topnav-inner">
+      <!-- Logo -->
+      <div class="logo">
+        <div class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#2563EB" />
+            <path d="M7 20 Q7 8 14 8 Q21 8 21 14 Q21 20 14 20" stroke="white" stroke-width="2.5" fill="none"
+              stroke-linecap="round" />
+            <circle cx="14" cy="20" r="2" fill="white" />
+          </svg>
+        </div>
+        <span class="logo-text">SmartRx <span class="logo-ai">AI</span></span>
+      </div>
+
+      <!-- Nav Tabs -->
+      <div class="nav-tabs" role="tablist">
+        <button class="nav-tab active" id="tab-upload" role="tab" aria-selected="true">Upload</button>
+        <button class="nav-tab" id="tab-history" role="tab" aria-selected="false">History</button>
+        <button class="nav-tab" id="tab-dashboard" role="tab" aria-selected="false">Dashboard</button>
+      </div>
+
+      <!-- Right Controls -->
+      <div class="nav-right">
+        <div class="ai-toggle-group">
+          <div class="ai-toggle-labels">
+            <span class="toggle-label-main">AI Mode On/Off</span>
+            <span class="toggle-label-sub">Local Processing</span>
+          </div>
+          <label class="toggle-switch" aria-label="Toggle AI mode">
+            <input type="checkbox" id="aiToggle" checked />
+            <span class="toggle-track">
+              <span class="toggle-thumb"></span>
+            </span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Disclaimer ── -->
+  <div class="disclaimer">
+    ⚕️ <strong>Educational Prototype</strong> — Not for real medical use. Always consult a licensed doctor.
+    <span class="status-pills" id="statusPills"></span>
+  </div>
+
+  <!-- ── Three-Column Layout ── -->
+  <main class="three-col" id="mainContent">
+
+    <section class="col-card" id="colUpload">
+      <h2 class="col-title">Upload Prescription</h2>
+
+      <!-- Mode Tabs -->
+      <div class="mode-tabs" role="tablist">
+        <button class="mode-tab active" id="modeTabImage" role="tab">📷 Image / OCR</button>
+        <button class="mode-tab" id="modeTabText" role="tab">⌨️ Manual Text</button>
+      </div>
+
+      <!-- IMAGE MODE -->
+      <div id="imageModePanel">
+        <input type="file" id="fileInput" accept="image/*" class="hidden" />
+
+        <!-- clickable / droppable zone -->
+        <div class="upload-zone" id="dropZone" tabindex="0" role="button"
+          aria-label="Click or drag to upload prescription image">
+          <div class="upload-zone-body" id="uploadZoneBody">
+            <div class="upload-icon-wrap">
+              <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 16 12 12 8 16" />
+                <line x1="12" y1="12" x2="12" y2="21" />
+                <path d="M20.39 18.39A5 5 0 0018 9h-1.26A8 8 0 103 16.3" />
+              </svg>
+            </div>
+            <p class="upload-hint">Click or drag a prescription photo here</p>
+            <p class="upload-sub">JPG, PNG, BMP, TIFF supported</p>
+          </div>
+          <img class="upload-preview hidden" id="previewImg" alt="Prescription preview" />
+        </div>
+
+        <!-- Image info row -->
+        <div class="file-info-row hidden" id="fileInfoRow">
+          <span class="file-name" id="fileName"></span>
+          <button class="btn-remove" id="btnClear">✕ Remove</button>
+        </div>
+
+        <!-- Analyse Button (image) -->
+        <button class="btn-analyse" id="btnAnalyse" disabled>
+          <span id="btnLabel">🔬 Analyse Prescription</span>
+          <span id="btnLoading" class="hidden">
+            <svg class="spin-icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2.5" fill="none" stroke-dasharray="28"
+                stroke-dashoffset="8" />
+            </svg>
+            Processing…
+          </span>
+        </button>
+
+        <!-- Try Demo -->
+        <button class="btn-demo" id="btnDemo">✨ Try Demo Prescription</button>
+
+      </div><!-- /imageModePanel -->
+
+      <!-- TEXT MODE -->
+      <div id="textModePanel" class="hidden">
+        <p class="text-mode-hint">Paste or type the prescription text below. The AI will detect medicines directly — no
+          image needed.</p>
+        <textarea id="manualTextarea" class="manual-textarea" rows="9" placeholder="Example:
+Paracetamol 650mg twice daily after food
+Amoxicillin 500mg three times daily
+Omeprazole 20mg before breakfast"></textarea>
+        <button class="btn-analyse" id="btnAnalyseText" disabled>
+          <span id="btnTextLabel">💊 Detect Medicines</span>
+          <span id="btnTextLoading" class="hidden">
+            <svg class="spin-icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2.5" fill="none" stroke-dasharray="28"
+                stroke-dashoffset="8" />
+            </svg>
+            Detecting…
+          </span>
+        </button>
+      </div><!-- /textModePanel -->
+
+      <!-- Step Checklist -->
+      <div class="step-list" id="stepList">
+        <div class="step-item" id="stepA">
+          <span class="step-check pending" id="checkA">
+            <svg viewBox="0 0 16 16">
+              <polyline points="3,8 7,12 13,4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="step-label">Uploading Image</span>
+        </div>
+        <div class="step-item" id="stepB">
+          <span class="step-check pending" id="checkB">
+            <svg viewBox="0 0 16 16">
+              <polyline points="3,8 7,12 13,4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="step-label">Preprocessing</span>
+        </div>
+        <div class="step-item" id="stepC">
+          <span class="step-check pending" id="checkC">
+            <svg viewBox="0 0 16 16">
+              <polyline points="3,8 7,12 13,4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="step-label">Running OCR</span>
+        </div>
+        <div class="step-item" id="stepD">
+          <span class="step-check pending" id="checkD">
+            <svg viewBox="0 0 16 16">
+              <polyline points="3,8 7,12 13,4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="step-label">Detecting medicines</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Column 2: Extracted Text ── -->
+    <section class="col-card" id="colText">
+      <h2 class="col-title">Extracted Text</h2>
+
+      <div class="ocr-box">
+        <div class="ocr-box-header">
+          <span class="ocr-box-label">Extracted Text</span>
+          <span class="ocr-conf-tag hidden" id="confTag"></span>
+        </div>
+        <textarea class="ocr-textarea" id="ocrTextarea" readonly
+          placeholder="Extracted prescription text will appear here after analysis…"></textarea>
+      </div>
+
+      <div class="ocr-actions">
+        <button class="btn-copy" id="btnCopy">Copy</button>
+        <span class="ocr-conf-label" id="ocrConfLabel"></span>
+      </div>
+
+      <!-- Empty prompt -->
+      <div class="ocr-empty" id="ocrEmpty">
+        <div class="ocr-empty-icon">📄</div>
+        <p>Upload a prescription image and click <strong>Analyse Prescription</strong> to extract the handwritten text.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Column 3: Detected Medicines ── -->
+    <section class="col-card" id="colMeds">
+      <div class="col-title-row">
+        <h2 class="col-title">Detected Medicines</h2>
+        <span class="med-badge" id="medBadge"></span>
+      </div>
+
+      <!-- Empty state -->
+      <div class="meds-empty" id="medsEmpty">
+        <div class="meds-empty-icon">💊</div>
+        <p>Medicine information will appear here after analysis.</p>
+      </div>
+
+      <!-- Medicine list -->
+      <div class="med-list" id="medList"></div>
+
+      <!-- No-medicines warning -->
+      <div class="no-meds-warn hidden" id="noMedsWarn">
+        ⚠️ No medicines detected. Try a clearer image.
+      </div>
+
+      <!-- System Architecture -->
+      <div class="arch-box">
+        <h3 class="arch-title">System Architecture</h3>
+        <div class="arch-flow">
+          <div class="arch-step">
+            <div class="arch-icon-wrap blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </div>
+            <span>User Upload</span>
+          </div>
+          <div class="arch-arrow-down">↓</div>
+          <div class="arch-row-two">
+            <div class="arch-step small">
+              <div class="arch-icon-wrap grey">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path d="M8 12h8M12 8v8" />
+                </svg>
+              </div>
+              <span>Preprocess</span>
+            </div>
+            <div class="arch-line">→</div>
+            <div class="arch-step small">
+              <div class="arch-icon-wrap grey">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                  <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+                  <polyline points="14,2 14,8 20,8" />
+                </svg>
+              </div>
+              <span>OCR Engine</span>
+            </div>
+            <div class="arch-line">→</div>
+            <div class="arch-step small">
+              <div class="arch-icon-wrap blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+              </div>
+              <span>Medicine Database</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── Toast ── -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+
+</html>

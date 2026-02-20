@@ -1,0 +1,1576 @@
+[
+  {
+    "name": "Paracetamol",
+    "aliases": [
+      "paracetamol",
+      "acetaminophen",
+      "crocin",
+      "tylenol",
+      "panadol",
+      "dolo",
+      "calpol",
+      "p-500",
+      "para",
+      "fevago",
+      "metacin"
+    ],
+    "use": "Relief of mild to moderate fever, headache, and body pain",
+    "dosage": "500mg – 1000mg per dose",
+    "timing": "After food",
+    "frequency": "Every 4–6 hours (max 4 doses/day)",
+    "precautions": "Do not exceed 4g/day. Avoid alcohol. Caution in liver disease.",
+    "category": "Analgesic / Antipyretic"
+  },
+  {
+    "name": "Amoxicillin",
+    "aliases": [
+      "amoxicillin",
+      "amoxil",
+      "trimox",
+      "amox",
+      "moxikind",
+      "novamox",
+      "amoxyclav",
+      "amoclan"
+    ],
+    "use": "Bacterial infections — throat, ear, chest, urinary tract",
+    "dosage": "250mg – 500mg per dose",
+    "timing": "With or without food",
+    "frequency": "Three times daily",
+    "precautions": "Complete the full course. Penicillin allergy risk. May cause diarrhea.",
+    "category": "Antibiotic (Penicillin)"
+  },
+  {
+    "name": "Ibuprofen",
+    "aliases": [
+      "ibuprofen",
+      "brufen",
+      "advil",
+      "motrin",
+      "combiflam",
+      "nurofen",
+      "ibugesic",
+      "ibuclin"
+    ],
+    "use": "Pain relief, fever reduction, anti-inflammatory",
+    "dosage": "200mg – 400mg per dose",
+    "timing": "After food (reduces stomach upset)",
+    "frequency": "Every 6–8 hours",
+    "precautions": "Avoid in peptic ulcer, kidney or heart disease. Not in third trimester.",
+    "category": "NSAID / Anti-inflammatory"
+  },
+  {
+    "name": "Cetirizine",
+    "aliases": [
+      "cetirizine",
+      "zyrtec",
+      "alerid",
+      "cetzine",
+      "okacet",
+      "cetcip",
+      "cetzine"
+    ],
+    "use": "Allergic rhinitis, urticaria, hay fever, skin allergies",
+    "dosage": "5mg – 10mg per dose",
+    "timing": "After food or at bedtime",
+    "frequency": "Once daily",
+    "precautions": "May cause drowsiness. Avoid driving. No alcohol.",
+    "category": "Antihistamine"
+  },
+  {
+    "name": "Omeprazole",
+    "aliases": [
+      "omeprazole",
+      "omez",
+      "prilosec",
+      "omacid",
+      "ocid",
+      "omjoint",
+      "omevac",
+      "losec"
+    ],
+    "use": "Acid reflux, GERD, peptic ulcer, heartburn",
+    "dosage": "20mg – 40mg per dose",
+    "timing": "30 minutes before breakfast",
+    "frequency": "Once or twice daily",
+    "precautions": "Long-term use may reduce Mg2+ and Vit B12. Monitor if >4 weeks.",
+    "category": "Proton Pump Inhibitor"
+  },
+  {
+    "name": "Metformin",
+    "aliases": [
+      "metformin",
+      "glucophage",
+      "glyciphage",
+      "obimet",
+      "glucomet",
+      "formin",
+      "glycomet",
+      "glyfor"
+    ],
+    "use": "Type 2 diabetes — lowers blood glucose",
+    "dosage": "500mg – 2000mg daily",
+    "timing": "With or after meals",
+    "frequency": "Twice or thrice daily",
+    "precautions": "Monitor kidney function. Avoid alcohol. Stop before contrast procedures.",
+    "category": "Antidiabetic (Biguanide)"
+  },
+  {
+    "name": "Azithromycin",
+    "aliases": [
+      "azithromycin",
+      "zithromax",
+      "azee",
+      "azithral",
+      "zady",
+      "atm",
+      "azifast",
+      "azibact"
+    ],
+    "use": "Bacterial infections — respiratory, skin, ear, STIs",
+    "dosage": "250mg – 500mg per dose",
+    "timing": "On empty stomach or with food",
+    "frequency": "Once daily for 3–5 days",
+    "precautions": "Inform doctor about heart conditions. Avoid antacids within 2 hours.",
+    "category": "Antibiotic (Macrolide)"
+  },
+  {
+    "name": "Diclofenac",
+    "aliases": [
+      "diclofenac",
+      "voveran",
+      "voltaren",
+      "dicloran",
+      "dynapar",
+      "diclomax",
+      "reactine",
+      "diclo"
+    ],
+    "use": "Arthritis, muscle pain, menstrual cramps, dental pain",
+    "dosage": "25mg – 75mg per dose",
+    "timing": "After food",
+    "frequency": "Two to three times daily",
+    "precautions": "Risk for heart/kidney/stomach. Avoid long-term use.",
+    "category": "NSAID / Anti-inflammatory"
+  },
+  {
+    "name": "Atorvastatin",
+    "aliases": [
+      "atorvastatin",
+      "lipitor",
+      "atorlip",
+      "aztor",
+      "atorva",
+      "lipicure",
+      "storvas",
+      "atorstat"
+    ],
+    "use": "Lowers LDL cholesterol, reduces cardiovascular risk",
+    "dosage": "10mg – 80mg per dose",
+    "timing": "Any time of day",
+    "frequency": "Once daily",
+    "precautions": "Avoid grapefruit. Report muscle pain. Regular LFTs.",
+    "category": "Statin"
+  },
+  {
+    "name": "Amlodipine",
+    "aliases": [
+      "amlodipine",
+      "norvasc",
+      "amlip",
+      "stamlo",
+      "amlong",
+      "amlopres",
+      "calchek",
+      "amlovas"
+    ],
+    "use": "Hypertension, angina (chest pain)",
+    "dosage": "2.5mg – 10mg per dose",
+    "timing": "Any time of day (consistently)",
+    "frequency": "Once daily",
+    "precautions": "Do not stop abruptly. May cause ankle swelling.",
+    "category": "Calcium Channel Blocker"
+  },
+  {
+    "name": "Metronidazole",
+    "aliases": [
+      "metronidazole",
+      "flagyl",
+      "metrogyl",
+      "metro",
+      "aristogyl",
+      "metrogel",
+      "metronid"
+    ],
+    "use": "Anaerobic bacterial and protozoal infections — gut, dental, pelvic",
+    "dosage": "200mg – 400mg per dose",
+    "timing": "After food",
+    "frequency": "Three times daily",
+    "precautions": "NO alcohol during or 48 h after treatment. Metallic taste expected.",
+    "category": "Antibiotic / Antiprotozoal"
+  },
+  {
+    "name": "Ranitidine",
+    "aliases": [
+      "ranitidine",
+      "zantac",
+      "rantac",
+      "aciloc",
+      "histak",
+      "zinetac"
+    ],
+    "use": "Heartburn, acid reflux, stomach ulcers",
+    "dosage": "75mg – 300mg per dose",
+    "timing": "Before meals or at bedtime",
+    "frequency": "Once or twice daily",
+    "precautions": "Consult doctor if symptoms persist.",
+    "category": "H2 Blocker"
+  },
+  {
+    "name": "Doxycycline",
+    "aliases": [
+      "doxycycline",
+      "vibramycin",
+      "doxt",
+      "doxy",
+      "doxybact",
+      "biodoxi",
+      "doxylab"
+    ],
+    "use": "Bacterial infections, acne, malaria prevention",
+    "dosage": "50mg – 200mg per dose",
+    "timing": "With food and full glass of water",
+    "frequency": "Once or twice daily",
+    "precautions": "Photosensitivity — avoid sun. Not for children <8 or pregnancy.",
+    "category": "Antibiotic (Tetracycline)"
+  },
+  {
+    "name": "Levocetirizine",
+    "aliases": [
+      "levocetirizine",
+      "xyzal",
+      "levocet",
+      "lcz",
+      "levozine",
+      "vozet",
+      "lerzin"
+    ],
+    "use": "Allergic rhinitis, chronic urticaria, hay fever",
+    "dosage": "2.5mg – 5mg per dose",
+    "timing": "Evening",
+    "frequency": "Once daily",
+    "precautions": "Drowsiness possible. Reduce dose in kidney impairment.",
+    "category": "Antihistamine"
+  },
+  {
+    "name": "Pantoprazole",
+    "aliases": [
+      "pantoprazole",
+      "pantocid",
+      "pan",
+      "pantop",
+      "pantozol",
+      "pantodac",
+      "nexpro",
+      "p 40"
+    ],
+    "use": "GERD, acid reflux, stomach ulcers",
+    "dosage": "20mg – 40mg per dose",
+    "timing": "30 minutes before breakfast",
+    "frequency": "Once or twice daily",
+    "precautions": "Long-term use reduces magnesium. Osteoporosis risk.",
+    "category": "Proton Pump Inhibitor"
+  },
+  {
+    "name": "Tramadol",
+    "aliases": [
+      "tramadol",
+      "ultram",
+      "tramazac",
+      "tramal",
+      "dolotramol"
+    ],
+    "use": "Moderate to severe pain",
+    "dosage": "50mg – 100mg per dose",
+    "timing": "With or without food",
+    "frequency": "Every 4–6 hours as needed",
+    "precautions": "Addiction risk. Do not drive. Avoid alcohol. Not for children.",
+    "category": "Opioid Analgesic"
+  },
+  {
+    "name": "Aspirin",
+    "aliases": [
+      "aspirin",
+      "ecosprin",
+      "disprin",
+      "acetylsalicylic",
+      "loprin",
+      "cardace",
+      "aspro"
+    ],
+    "use": "Pain, fever; low-dose for heart/stroke prevention",
+    "dosage": "75mg (cardio) – 900mg (pain)",
+    "timing": "After food",
+    "frequency": "Once daily (low-dose) or every 4–6 h (pain)",
+    "precautions": "Not for children <16. Bleeding risk. GI irritation.",
+    "category": "NSAID / Antiplatelet"
+  },
+  {
+    "name": "Ciprofloxacin",
+    "aliases": [
+      "ciprofloxacin",
+      "cipro",
+      "ciplox",
+      "cifran",
+      "ciprobid",
+      "ciprolet",
+      "ciprox"
+    ],
+    "use": "UTI, respiratory, skin, bone and joint bacterial infections",
+    "dosage": "250mg – 750mg per dose",
+    "timing": "With or without food",
+    "frequency": "Twice daily",
+    "precautions": "Avoid dairy/antacids 2 h before/after. Tendon damage risk. Complete course.",
+    "category": "Antibiotic (Fluoroquinolone)"
+  },
+  {
+    "name": "Clopidogrel",
+    "aliases": [
+      "clopidogrel",
+      "plavix",
+      "clopilet",
+      "deplatt",
+      "clavix",
+      "clodrel"
+    ],
+    "use": "Prevents blood clots after heart attack, stroke, stent",
+    "dosage": "75mg per dose",
+    "timing": "Any time consistently",
+    "frequency": "Once daily",
+    "precautions": "Do not stop without doctor's advice. Bleeding risk.",
+    "category": "Antiplatelet"
+  },
+  {
+    "name": "Levothyroxine",
+    "aliases": [
+      "levothyroxine",
+      "eltroxin",
+      "synthroid",
+      "thyronorm",
+      "thyrox",
+      "thyrofit"
+    ],
+    "use": "Hypothyroidism — replaces thyroid hormone",
+    "dosage": "25mcg – 200mcg (as prescribed)",
+    "timing": "30–60 min before breakfast on empty stomach",
+    "frequency": "Once daily",
+    "precautions": "Avoid Ca/Fe/antacids within 4 h. Regular TFTs required.",
+    "category": "Thyroid Hormone"
+  },
+  {
+    "name": "Salbutamol",
+    "aliases": [
+      "salbutamol",
+      "albuterol",
+      "ventolin",
+      "asthalin",
+      "aerolin",
+      "salbair",
+      "proventil"
+    ],
+    "use": "Asthma, COPD — opens airways, relieves wheezing",
+    "dosage": "100mcg/puff inhaler; 2–4 mg tablet",
+    "timing": "As needed (inhaler) / After food (tablet)",
+    "frequency": "Every 4–6 hours as needed",
+    "precautions": "Overuse causes palpitations. Frequent use indicates poor asthma control.",
+    "category": "Bronchodilator (SABA)"
+  },
+  {
+    "name": "Pregabalin",
+    "aliases": [
+      "pregabalin",
+      "lyrica",
+      "pregalin",
+      "nervigesic",
+      "pregabid",
+      "pregarica",
+      "maxgalin"
+    ],
+    "use": "Neuropathic pain, epilepsy, fibromyalgia, anxiety",
+    "dosage": "25mg – 300mg per dose",
+    "timing": "With or without food",
+    "frequency": "Two to three times daily",
+    "precautions": "Dizziness, drowsiness. Do not stop suddenly. Dependence risk.",
+    "category": "Anticonvulsant / Neuropathic"
+  },
+  {
+    "name": "Sertraline",
+    "aliases": [
+      "sertraline",
+      "zoloft",
+      "serta",
+      "daxid",
+      "serlift",
+      "serenata"
+    ],
+    "use": "Depression, OCD, panic disorder, PTSD, anxiety",
+    "dosage": "25mg – 200mg per dose",
+    "timing": "Morning or evening consistently",
+    "frequency": "Once daily",
+    "precautions": "Takes 2–4 weeks to work. Do not stop abruptly. Avoid alcohol.",
+    "category": "SSRI Antidepressant"
+  },
+  {
+    "name": "Glimepiride",
+    "aliases": [
+      "glimepiride",
+      "amaryl",
+      "glimpid",
+      "glimy",
+      "glimstar",
+      "glimisave"
+    ],
+    "use": "Type 2 diabetes — stimulates insulin from pancreas",
+    "dosage": "1mg – 4mg per dose",
+    "timing": "With breakfast",
+    "frequency": "Once daily",
+    "precautions": "Hypoglycaemia risk. Do not skip meals. Monitor blood glucose.",
+    "category": "Antidiabetic (Sulfonylurea)"
+  },
+  {
+    "name": "Montelukast",
+    "aliases": [
+      "montelukast",
+      "singulair",
+      "montair",
+      "romilast",
+      "lukotas",
+      "montiflo"
+    ],
+    "use": "Asthma prevention, allergic rhinitis",
+    "dosage": "4mg – 10mg",
+    "timing": "Evening",
+    "frequency": "Once daily",
+    "precautions": "Not for acute attacks. May affect mood or sleep.",
+    "category": "Leukotriene Antagonist"
+  },
+  {
+    "name": "Folic Acid",
+    "aliases": [
+      "folic acid",
+      "folate",
+      "folvite",
+      "folicip",
+      "folinine",
+      "fa",
+      "folirin"
+    ],
+    "use": "Neural tube defect prevention in pregnancy; folate deficiency",
+    "dosage": "0.4mg – 5mg per dose",
+    "timing": "After food",
+    "frequency": "Once daily",
+    "precautions": "Safe; high doses may mask B12 deficiency.",
+    "category": "Vitamin / Supplement"
+  },
+  {
+    "name": "Vitamin D3",
+    "aliases": [
+      "vitamin d3",
+      "cholecalciferol",
+      "calcirol",
+      "d3",
+      "calciferol",
+      "uprise",
+      "d-cal",
+      "vit d"
+    ],
+    "use": "Vitamin D deficiency, bone health, immune support",
+    "dosage": "1000 IU – 60,000 IU (dose varies)",
+    "timing": "With fatty meals for best absorption",
+    "frequency": "Daily or weekly depending on dose",
+    "precautions": "Toxicity possible at very high doses. Monitor serum 25-OH-D.",
+    "category": "Vitamin / Supplement"
+  },
+  {
+    "name": "Clonazepam",
+    "aliases": [
+      "clonazepam",
+      "klonopin",
+      "rivotril",
+      "clonotril",
+      "zapiz"
+    ],
+    "use": "Epilepsy, panic disorder, anxiety",
+    "dosage": "0.25mg – 2mg per dose",
+    "timing": "With or without food",
+    "frequency": "Two to three times daily",
+    "precautions": "High dependence risk. Do not stop abruptly. Avoid alcohol.",
+    "category": "Benzodiazepine"
+  },
+  {
+    "name": "Hydrochlorothiazide",
+    "aliases": [
+      "hydrochlorothiazide",
+      "hctz",
+      "aquazide",
+      "esidrex",
+      "hydrazide"
+    ],
+    "use": "Hypertension, oedema (fluid retention)",
+    "dosage": "12.5mg – 50mg per dose",
+    "timing": "Morning",
+    "frequency": "Once daily",
+    "precautions": "Low potassium — eat bananas/fruits. Monitor blood sugar.",
+    "category": "Diuretic (Thiazide)"
+  },
+  {
+    "name": "Furosemide",
+    "aliases": [
+      "furosemide",
+      "lasix",
+      "frusemide",
+      "frusenex",
+      "frusid",
+      "furosed"
+    ],
+    "use": "Oedema from heart failure, liver or kidney disease; hypertension",
+    "dosage": "20mg – 80mg per dose",
+    "timing": "Morning (to avoid night urination)",
+    "frequency": "Once or twice daily",
+    "precautions": "Monitor electrolytes — low K+ and Na+. Stay hydrated.",
+    "category": "Loop Diuretic"
+  },
+  {
+    "name": "Spironolactone",
+    "aliases": [
+      "spironolactone",
+      "aldactone",
+      "spiromide",
+      "spiractin"
+    ],
+    "use": "Heart failure, oedema, primary hyperaldosteronism, PCOS",
+    "dosage": "25mg – 200mg per dose",
+    "timing": "With food",
+    "frequency": "Once or twice daily",
+    "precautions": "Avoid high-K+ foods. Monitor kidney function and potassium levels.",
+    "category": "Potassium-Sparing Diuretic"
+  },
+  {
+    "name": "Lisinopril",
+    "aliases": [
+      "lisinopril",
+      "zestril",
+      "prinivil",
+      "lisovir",
+      "lipril",
+      "lisace"
+    ],
+    "use": "Hypertension, heart failure, diabetic kidney disease",
+    "dosage": "5mg – 40mg per dose",
+    "timing": "Any time consistently",
+    "frequency": "Once daily",
+    "precautions": "Dry cough common. Risk of angioedema. Avoid in pregnancy. Monitor K+.",
+    "category": "ACE Inhibitor"
+  },
+  {
+    "name": "Losartan",
+    "aliases": [
+      "losartan",
+      "cozaar",
+      "losartas",
+      "losakind",
+      "losacar",
+      "repace"
+    ],
+    "use": "Hypertension, diabetic nephropathy, heart failure",
+    "dosage": "25mg – 100mg per dose",
+    "timing": "Any time consistently",
+    "frequency": "Once daily",
+    "precautions": "Avoid in pregnancy. Monitor potassium and kidney function.",
+    "category": "ARB (Angiotensin Receptor Blocker)"
+  },
+  {
+    "name": "Telmisartan",
+    "aliases": [
+      "telmisartan",
+      "micardis",
+      "telma",
+      "telmikind",
+      "telsar",
+      "telsart"
+    ],
+    "use": "Hypertension, cardiovascular risk reduction",
+    "dosage": "20mg – 80mg per dose",
+    "timing": "Any time consistently",
+    "frequency": "Once daily",
+    "precautions": "Avoid in pregnancy. May raise blood potassium.",
+    "category": "ARB"
+  },
+  {
+    "name": "Metoprolol",
+    "aliases": [
+      "metoprolol",
+      "lopressor",
+      "toprol",
+      "betaloc",
+      "metolar",
+      "revelol",
+      "seloken"
+    ],
+    "use": "Hypertension, angina, heart failure, arrhythmia",
+    "dosage": "25mg – 200mg per dose",
+    "timing": "With food",
+    "frequency": "Once or twice daily",
+    "precautions": "Do not stop abruptly — may worsen angina. Bradycardia risk. Avoid in asthma.",
+    "category": "Beta Blocker"
+  },
+  {
+    "name": "Atenolol",
+    "aliases": [
+      "atenolol",
+      "tenormin",
+      "aten",
+      "atocor",
+      "betacard",
+      "atenova"
+    ],
+    "use": "Hypertension, angina, heart rate control",
+    "dosage": "25mg – 100mg per dose",
+    "timing": "Morning",
+    "frequency": "Once daily",
+    "precautions": "Do not stop suddenly. Avoid in asthma/COPD. Mask hypoglycaemia signs.",
+    "category": "Beta Blocker"
+  },
+  {
+    "name": "Bisoprolol",
+    "aliases": [
+      "bisoprolol",
+      "zebeta",
+      "concor",
+      "bisocor",
+      "biselect",
+      "bisoheart"
+    ],
+    "use": "Hypertension, heart failure, angina, arrhythmia",
+    "dosage": "1.25mg – 10mg per dose",
+    "timing": "Morning with or without food",
+    "frequency": "Once daily",
+    "precautions": "Do not stop abruptly. Bradycardia/bronchospasm risk.",
+    "category": "Beta Blocker"
+  },
+  {
+    "name": "Warfarin",
+    "aliases": [
+      "warfarin",
+      "coumadin",
+      "warf",
+      "warfin",
+      "uniwarfin"
+    ],
+    "use": "Blood clot prevention — DVT, PE, atrial fibrillation, mechanical valves",
+    "dosage": "As per INR target (1–10 mg)",
+    "timing": "Same time each day",
+    "frequency": "Once daily",
+    "precautions": "Regular INR monitoring essential. Many drug and food interactions — consistent Vit K intake.",
+    "category": "Anticoagulant"
+  },
+  {
+    "name": "Rivaroxaban",
+    "aliases": [
+      "rivaroxaban",
+      "xarelto",
+      "xareltan",
+      "rivaro"
+    ],
+    "use": "Blood clot prevention — DVT, PE, stroke in atrial fibrillation",
+    "dosage": "10mg – 20mg per dose",
+    "timing": "With evening meal",
+    "frequency": "Once daily (or twice for acute DVT)",
+    "precautions": "Bleeding risk. Do not stop without doctor's advice. No routine monitoring needed.",
+    "category": "Anticoagulant (DOAC)"
+  },
+  {
+    "name": "Apixaban",
+    "aliases": [
+      "apixaban",
+      "eliquis",
+      "apixa"
+    ],
+    "use": "Stroke prevention in AF, DVT/PE treatment and prevention",
+    "dosage": "2.5mg – 10mg per dose",
+    "timing": "With or without food",
+    "frequency": "Twice daily",
+    "precautions": "Bleeding risk. Avoid stopping abruptly. Renal monitoring.",
+    "category": "Anticoagulant (DOAC)"
+  },
+  {
+    "name": "Digoxin",
+    "aliases": [
+      "digoxin",
+      "lanoxin",
+      "ditaven",
+      "lanacrist"
+    ],
+    "use": "Heart failure, atrial fibrillation — slows heart rate",
+    "dosage": "0.0625mg – 0.25mg per dose",
+    "timing": "Same time daily",
+    "frequency": "Once daily",
+    "precautions": "Narrow therapeutic index. Monitor digoxin levels. Low K+ increases toxicity.",
+    "category": "Cardiac Glycoside"
+  },
+  {
+    "name": "Amiodarone",
+    "aliases": [
+      "amiodarone",
+      "cordarone",
+      "pacerone",
+      "amiocard"
+    ],
+    "use": "Life-threatening arrhythmias — ventricular/atrial",
+    "dosage": "100mg – 400mg per dose",
+    "timing": "With or after food",
+    "frequency": "Once daily (maintenance)",
+    "precautions": "Photosensitivity. Thyroid, lung, liver toxicity with long use. Drug interactions.",
+    "category": "Antiarrhythmic"
+  },
+  {
+    "name": "Rosuvastatin",
+    "aliases": [
+      "rosuvastatin",
+      "crestor",
+      "rosuvas",
+      "rozavel",
+      "rosufit",
+      "rova"
+    ],
+    "use": "Lowers LDL cholesterol and triglycerides",
+    "dosage": "5mg – 40mg per dose",
+    "timing": "Any time of day",
+    "frequency": "Once daily",
+    "precautions": "Muscle pain risk. Avoid grapefruit. Monitor LFTs.",
+    "category": "Statin"
+  },
+  {
+    "name": "Sitagliptin",
+    "aliases": [
+      "sitagliptin",
+      "januvia",
+      "istavel",
+      "sitaglit",
+      "zita"
+    ],
+    "use": "Type 2 diabetes — DPP-4 inhibitor, improves insulin release",
+    "dosage": "25mg – 100mg per dose",
+    "timing": "With or without food",
+    "frequency": "Once daily",
+    "precautions": "Pancreatitis risk. Dose adjust in kidney disease. Rare joint pain.",
+    "category": "Antidiabetic (DPP-4 Inhibitor)"
+  },
+  {
+    "name": "Empagliflozin",
+    "aliases": [
+      "empagliflozin",
+      "jardiance",
+      "empagli",
+      "empaglu"
+    ],
+    "use": "Type 2 diabetes, heart failure, CKD",
+    "dosage": "10mg – 25mg per dose",
+    "timing": "Morning with or without food",
+    "frequency": "Once daily",
+    "precautions": "Risk of genital infections, DKA. Stay hydrated. Hold before surgery.",
+    "category": "Antidiabetic (SGLT-2 Inhibitor)"
+  },
+  {
+    "name": "Insulin",
+    "aliases": [
+      "insulin",
+      "humulin",
+      "novolin",
+      "humalog",
+      "novorapid",
+      "lantus",
+      "glargine",
+      "levemir"
+    ],
+    "use": "Diabetes management — type 1 and type 2",
+    "dosage": "As prescribed by doctor (units)",
+    "timing": "Before meals (rapid-acting) or at bedtime (long-acting)",
+    "frequency": "One or more times daily as prescribed",
+    "precautions": "Hypoglycaemia risk. Rotate injection sites. Never skip meals after injection.",
+    "category": "Insulin"
+  },
+  {
+    "name": "Ondansetron",
+    "aliases": [
+      "ondansetron",
+      "zofran",
+      "emeset",
+      "ondem",
+      "ondanset",
+      "vomistop",
+      "odanom"
+    ],
+    "use": "Nausea and vomiting — chemotherapy, surgery, gastroenteritis",
+    "dosage": "4mg – 8mg per dose",
+    "timing": "30 min before chemotherapy or as needed",
+    "frequency": "Every 8 hours",
+    "precautions": "May cause headache or constipation. QT prolongation risk at high doses.",
+    "category": "Antiemetic (5-HT3 Antagonist)"
+  },
+  {
+    "name": "Domperidone",
+    "aliases": [
+      "domperidone",
+      "motilium",
+      "domstal",
+      "vomistop",
+      "domdom",
+      "motigut"
+    ],
+    "use": "Nausea, vomiting, gastroparesis, bloating",
+    "dosage": "10mg per dose",
+    "timing": "15–30 minutes before meals",
+    "frequency": "Three times daily",
+    "precautions": "Use lowest dose for shortest time. Cardiac risk with long use.",
+    "category": "Prokinetic / Antiemetic"
+  },
+  {
+    "name": "Loperamide",
+    "aliases": [
+      "loperamide",
+      "imodium",
+      "eldoper",
+      "lopemid",
+      "lomotil"
+    ],
+    "use": "Acute and chronic diarrhoea",
+    "dosage": "2mg – 4mg per dose",
+    "timing": "After loose stool",
+    "frequency": "After each loose stool (max 16 mg/day)",
+    "precautions": "Not for bloody diarrhoea or if fever present. Stop if no improvement in 48 h.",
+    "category": "Antidiarrhoeal"
+  },
+  {
+    "name": "Bisacodyl",
+    "aliases": [
+      "bisacodyl",
+      "dulcolax",
+      "laxoberon",
+      "lunelax",
+      "bisakol"
+    ],
+    "use": "Constipation relief, bowel preparation",
+    "dosage": "5mg – 15mg per dose",
+    "timing": "At bedtime (tablets); 30 min before desired effect (suppository)",
+    "frequency": "Once daily or as needed",
+    "precautions": "Do not take with milk or antacids (within 1 h). Not for long-term use.",
+    "category": "Laxative (Stimulant)"
+  },
+  {
+    "name": "Antacid",
+    "aliases": [
+      "antacid",
+      "gelusil",
+      "digene",
+      "maalox",
+      "gaviscon",
+      "eno",
+      "mucaine",
+      "kremil"
+    ],
+    "use": "Heartburn, acid indigestion, stomach pain",
+    "dosage": "One to two tablets or 10–20 mL",
+    "timing": "After meals and at bedtime",
+    "frequency": "2–4 times daily",
+    "precautions": "Interferes with absorption of other drugs. Space medications by 2 hours.",
+    "category": "Antacid"
+  },
+  {
+    "name": "Lactulose",
+    "aliases": [
+      "lactulose",
+      "duphalac",
+      "lactopure",
+      "lacitol",
+      "looz"
+    ],
+    "use": "Constipation, hepatic encephalopathy",
+    "dosage": "10ml – 30ml per dose",
+    "timing": "With food or drink",
+    "frequency": "Once or twice daily",
+    "precautions": "May cause bloating. Takes 24–48 h to work.",
+    "category": "Osmotic Laxative"
+  },
+  {
+    "name": "Gabapentin",
+    "aliases": [
+      "gabapentin",
+      "neurontin",
+      "gabapin",
+      "gabatop",
+      "gabapin nt",
+      "nupentin"
+    ],
+    "use": "Neuropathic pain, epilepsy, postherpetic neuralgia",
+    "dosage": "100mg – 800mg per dose",
+    "timing": "With or without food",
+    "frequency": "Three times daily",
+    "precautions": "Sedation, dizziness. Do not stop suddenly. Reduce dose in renal impairment.",
+    "category": "Anticonvulsant / Neuropathic"
+  },
+  {
+    "name": "Carbamazepine",
+    "aliases": [
+      "carbamazepine",
+      "tegretol",
+      "mazetol",
+      "zeptol",
+      "carbatol"
+    ],
+    "use": "Epilepsy, trigeminal neuralgia, bipolar disorder",
+    "dosage": "100mg – 800mg per dose",
+    "timing": "With food",
+    "frequency": "Two to three times daily",
+    "precautions": "Many drug interactions. Blood count and liver monitoring. Avoid grapefruit. Stevens-Johnson risk.",
+    "category": "Anticonvulsant / Mood Stabiliser"
+  },
+  {
+    "name": "Phenytoin",
+    "aliases": [
+      "phenytoin",
+      "dilantin",
+      "eptoin",
+      "phenytoine"
+    ],
+    "use": "Epilepsy — tonic-clonic and partial seizures",
+    "dosage": "100mg – 300mg daily",
+    "timing": "With food",
+    "frequency": "Two to three times daily",
+    "precautions": "Narrow therapeutic index. Drug interactions. Gum overgrowth. Monitor serum levels.",
+    "category": "Anticonvulsant"
+  },
+  {
+    "name": "Valproate",
+    "aliases": [
+      "valproate",
+      "valproic acid",
+      "depakote",
+      "convulex",
+      "encorate",
+      "valprol",
+      "valparin"
+    ],
+    "use": "Epilepsy, bipolar disorder, migraine prevention",
+    "dosage": "200mg – 1000mg per dose",
+    "timing": "With food",
+    "frequency": "Two to three times daily",
+    "precautions": "Teratogenic — avoid in pregnancy. Liver toxicity. Weight gain. Monitor levels.",
+    "category": "Anticonvulsant / Mood Stabiliser"
+  },
+  {
+    "name": "Alprazolam",
+    "aliases": [
+      "alprazolam",
+      "xanax",
+      "restyl",
+      "alprax",
+      "alzolam",
+      "esparon"
+    ],
+    "use": "Anxiety disorders, panic disorder",
+    "dosage": "0.25mg – 0.5mg per dose",
+    "timing": "With or without food",
+    "frequency": "Two to three times daily",
+    "precautions": "High dependence potential. Sedation. Avoid alcohol. Do not stop abruptly.",
+    "category": "Benzodiazepine"
+  },
+  {
+    "name": "Diazepam",
+    "aliases": [
+      "diazepam",
+      "valium",
+      "diastat",
+      "calmpose",
+      "diaz"
+    ],
+    "use": "Anxiety, alcohol withdrawal, muscle spasm, seizures",
+    "dosage": "2mg – 10mg per dose",
+    "timing": "With or without food",
+    "frequency": "Two to four times daily",
+    "precautions": "Sedation. Dependence risk. Avoid alcohol. Do not stop abruptly.",
+    "category": "Benzodiazepine"
+  },
+  {
+    "name": "Fluoxetine",
+    "aliases": [
+      "fluoxetine",
+      "prozac",
+      "flunil",
+      "fludep",
+      "oxetin",
+      "fluoxen"
+    ],
+    "use": "Depression, OCD, bulimia, panic disorder",
+    "dosage": "10mg – 80mg per dose",
+    "timing": "Morning",
+    "frequency": "Once daily",
+    "precautions": "Takes 4–6 weeks. Long half-life. Interactions with MAOIs (serotonin syndrome).",
+    "category": "SSRI Antidepressant"
+  },
+  {
+    "name": "Escitalopram",
+    "aliases": [
+      "escitalopram",
+      "lexapro",
+      "cipralex",
+      "stalopam",
+      "rexipra",
+      "nexito"
+    ],
+    "use": "Depression, generalised anxiety disorder",
+    "dosage": "5mg – 20mg per dose",
+    "timing": "Morning or evening consistently",
+    "frequency": "Once daily",
+    "precautions": "Avoid abrupt stopping. QT prolongation at high doses. MAOI interaction.",
+    "category": "SSRI Antidepressant"
+  },
+  {
+    "name": "Venlafaxine",
+    "aliases": [
+      "venlafaxine",
+      "effexor",
+      "veniz",
+      "venlor",
+      "vencap"
+    ],
+    "use": "Depression, anxiety, panic disorder, neuropathic pain",
+    "dosage": "37.5mg – 225mg per dose",
+    "timing": "With food",
+    "frequency": "Once or twice daily",
+    "precautions": "Blood pressure increase. Nausea on starting. Do not stop abruptly.",
+    "category": "SNRI Antidepressant"
+  },
+  {
+    "name": "Quetiapine",
+    "aliases": [
+      "quetiapine",
+      "seroquel",
+      "qutipin",
+      "quepin",
+      "qutan"
+    ],
+    "use": "Schizophrenia, bipolar disorder, major depression (adjunct)",
+    "dosage": "25mg – 800mg per dose",
+    "timing": "With or without food",
+    "frequency": "Twice daily (or once at night)",
+    "precautions": "Sedation. Weight gain. Metabolic effects. QT prolongation risk.",
+    "category": "Atypical Antipsychotic"
+  },
+  {
+    "name": "Olanzapine",
+    "aliases": [
+      "olanzapine",
+      "zyprexa",
+      "oleanz",
+      "olanex",
+      "oliza"
+    ],
+    "use": "Schizophrenia, bipolar disorder, acute agitation",
+    "dosage": "2.5mg – 20mg per dose",
+    "timing": "Any time consistently",
+    "frequency": "Once daily",
+    "precautions": "Weight gain, metabolic syndrome. Sedation. Diabetes risk.",
+    "category": "Atypical Antipsychotic"
+  },
+  {
+    "name": "Risperidone",
+    "aliases": [
+      "risperidone",
+      "risperdal",
+      "sizopin",
+      "risnia",
+      "sizodon"
+    ],
+    "use": "Schizophrenia, bipolar disorder, autism-related irritability",
+    "dosage": "0.5mg – 8mg per dose",
+    "timing": "With or without food",
+    "frequency": "Once or twice daily",
+    "precautions": "EPS risk, weight gain, elevated prolactin. Monitor metabolic parameters.",
+    "category": "Atypical Antipsychotic"
+  },
+  {
+    "name": "Dexamethasone",
+    "aliases": [
+      "dexamethasone",
+      "decadron",
+      "dexona",
+      "defcort",
+      "dex"
+    ],
+    "use": "Inflammation, allergic reactions, autoimmune diseases, brain oedema",
+    "dosage": "0.5mg – 24mg per dose",
+    "timing": "With food (morning preferred)",
+    "frequency": "Once to multiple times daily",
+    "precautions": "Immunosuppression. Raise blood sugar. Bone loss with long use. Do not stop abruptly.",
+    "category": "Corticosteroid"
+  },
+  {
+    "name": "Prednisolone",
+    "aliases": [
+      "prednisolone",
+      "wysolone",
+      "omnacortil",
+      "deltacortil",
+      "pred"
+    ],
+    "use": "Asthma, allergies, autoimmune disorders, inflammatory conditions",
+    "dosage": "5mg – 60mg per dose",
+    "timing": "Morning with food",
+    "frequency": "Once daily (taper schedule usually applied)",
+    "precautions": "Weight gain, mood changes, BP rise, high glucose. Taper slowly; never stop abruptly.",
+    "category": "Corticosteroid"
+  },
+  {
+    "name": "Budesonide",
+    "aliases": [
+      "budesonide",
+      "pulmicort",
+      "budecort",
+      "rhinocort",
+      "budenase"
+    ],
+    "use": "Asthma (inhaled), Crohn's disease, allergic rhinitis (nasal spray)",
+    "dosage": "100–400 mcg/day inhaled; 3–9 mg oral",
+    "timing": "Twice daily (inhaler)",
+    "frequency": "Morning and evening",
+    "precautions": "Rinse mouth after inhaler. Not for acute attacks. Adrenal suppression with high dose.",
+    "category": "Inhaled Corticosteroid"
+  },
+  {
+    "name": "Fluticasone",
+    "aliases": [
+      "fluticasone",
+      "flixotide",
+      "flonase",
+      "flutide",
+      "flovent"
+    ],
+    "use": "Asthma, allergic rhinitis (nasal spray)",
+    "dosage": "50–500 mcg/day inhaled",
+    "timing": "Twice daily",
+    "frequency": "Morning and evening",
+    "precautions": "Rinse mouth after inhaler. Not a rescue inhaler. Adrenal suppression at high doses.",
+    "category": "Inhaled Corticosteroid"
+  },
+  {
+    "name": "Cefuroxime",
+    "aliases": [
+      "cefuroxime",
+      "zinacef",
+      "xorimax",
+      "ceftin",
+      "cefox"
+    ],
+    "use": "Respiratory, skin, urinary tract and ear bacterial infections",
+    "dosage": "125mg – 500mg per dose",
+    "timing": "After food",
+    "frequency": "Twice daily",
+    "precautions": "Complete full course. Penicillin cross-allergy possible.",
+    "category": "Antibiotic (2nd Gen Cephalosporin)"
+  },
+  {
+    "name": "Cefixime",
+    "aliases": [
+      "cefixime",
+      "suprax",
+      "taxim o",
+      "cefi",
+      "mahacef",
+      "cefix"
+    ],
+    "use": "Ear, throat, urinary tract, gonorrhoea, typhoid",
+    "dosage": "100mg – 400mg per dose",
+    "timing": "With or without food",
+    "frequency": "Once or twice daily",
+    "precautions": "Complete full course. May cause diarrhoea.",
+    "category": "Antibiotic (3rd Gen Cephalosporin)"
+  },
+  {
+    "name": "Ceftriaxone",
+    "aliases": [
+      "ceftriaxone",
+      "rocephin",
+      "monocef",
+      "oframax",
+      "ceftrex"
+    ],
+    "use": "Severe bacterial infections — sepsis, meningitis, pneumonia (injection)",
+    "dosage": "1g – 2g per dose (IV/IM)",
+    "timing": "As administered in hospital",
+    "frequency": "Once or twice daily",
+    "precautions": "Hospital-administered. Monitor kidney/liver function. Cross-allergy with penicillin.",
+    "category": "Antibiotic (3rd Gen Cephalosporin)"
+  },
+  {
+    "name": "Vancomycin",
+    "aliases": [
+      "vancomycin",
+      "vancocin",
+      "vancoled"
+    ],
+    "use": "MRSA and other resistant Gram-positive bacterial infections",
+    "dosage": "500mg – 2g per dose (IV)",
+    "timing": "Hospital IV infusion",
+    "frequency": "Every 6–12 hours",
+    "precautions": "Nephrotoxic and ototoxic. Monitor serum levels, kidney function.",
+    "category": "Antibiotic (Glycopeptide)"
+  },
+  {
+    "name": "Fluconazole",
+    "aliases": [
+      "fluconazole",
+      "diflucan",
+      "forcan",
+      "flucan",
+      "flucos"
+    ],
+    "use": "Fungal infections — candida (oral, vaginal, systemic), cryptococcal meningitis",
+    "dosage": "50mg – 400mg per dose",
+    "timing": "With or without food",
+    "frequency": "Once daily",
+    "precautions": "Multiple drug interactions. Monitor liver function with prolonged use.",
+    "category": "Antifungal (Azole)"
+  },
+  {
+    "name": "Clotrimazole",
+    "aliases": [
+      "clotrimazole",
+      "canesten",
+      "clotri",
+      "candid",
+      "clomaz"
+    ],
+    "use": "Fungal skin/nail infections, vaginal thrush (topical/pessary)",
+    "dosage": "1% cream applied twice daily",
+    "timing": "Morning and evening",
+    "frequency": "For 2–4 weeks",
+    "precautions": "External use only (cream). Do not use in eyes. May weaken condom latex.",
+    "category": "Antifungal (Topical)"
+  },
+  {
+    "name": "Acyclovir",
+    "aliases": [
+      "acyclovir",
+      "aciclovir",
+      "zovirax",
+      "acivir",
+      "herpex",
+      "acyvir"
+    ],
+    "use": "Herpes simplex, herpes zoster (shingles), chickenpox",
+    "dosage": "200mg – 800mg per dose",
+    "timing": "With or without food",
+    "frequency": "Five times daily (herpes) or 4 times (shingles)",
+    "precautions": "Stay well hydrated. Reduce dose in renal impairment.",
+    "category": "Antiviral"
+  },
+  {
+    "name": "Oseltamivir",
+    "aliases": [
+      "oseltamivir",
+      "tamiflu",
+      "antiflu",
+      "fluhere"
+    ],
+    "use": "Treatment and prevention of influenza (flu)",
+    "dosage": "75mg per dose",
+    "timing": "With food (reduces nausea)",
+    "frequency": "Twice daily (5 days for treatment)",
+    "precautions": "Start within 48 h of symptoms. Nausea common. Psychiatric events reported rarely.",
+    "category": "Antiviral (Neuraminidase Inhibitor)"
+  },
+  {
+    "name": "Hydroxychloroquine",
+    "aliases": [
+      "hydroxychloroquine",
+      "plaquenil",
+      "hcqs",
+      "hydroxychloroquin"
+    ],
+    "use": "Malaria, rheumatoid arthritis, lupus, Sjögren's syndrome",
+    "dosage": "200mg – 400mg per dose",
+    "timing": "With food or milk",
+    "frequency": "Once or twice daily",
+    "precautions": "Annual eye exam for retinopathy. Blood count monitoring. QT prolongation risk.",
+    "category": "Antimalarial / DMARD"
+  },
+  {
+    "name": "Artemether-Lumefantrine",
+    "aliases": [
+      "artemether lumefantrine",
+      "coartem",
+      "riamet",
+      "lurimal",
+      "alfamox"
+    ],
+    "use": "Uncomplicated Plasmodium falciparum malaria",
+    "dosage": "1 tablet = artemether 20mg + lumefantrine 120mg",
+    "timing": "With fatty food (improves absorption)",
+    "frequency": "Twice daily for 3 days",
+    "precautions": "Complete full 6-dose course. Avoid driving if dizzy. QT prolongation risk.",
+    "category": "Antimalarial"
+  },
+  {
+    "name": "Methotrexate",
+    "aliases": [
+      "methotrexate",
+      "methofar",
+      "folitrax",
+      "imutrex",
+      "mtx"
+    ],
+    "use": "Rheumatoid arthritis, psoriasis, some cancers",
+    "dosage": "7.5mg – 25mg weekly (RA); higher for cancer",
+    "timing": "Same day each week",
+    "frequency": "Once weekly (RA/psoriasis)",
+    "precautions": "Folic acid supplementation required. Bone marrow suppression, liver toxicity. Contraindicated in pregnancy.",
+    "category": "DMARD / Antimetabolite"
+  },
+  {
+    "name": "Hydroxyzine",
+    "aliases": [
+      "hydroxyzine",
+      "atarax",
+      "vistaril",
+      "ucerax"
+    ],
+    "use": "Anxiety, itching (pruritus), allergic reactions, pre-medication",
+    "dosage": "10mg – 50mg per dose",
+    "timing": "With or without food",
+    "frequency": "Three to four times daily",
+    "precautions": "Sedating. Avoid alcohol and driving.",
+    "category": "Antihistamine / Anxiolytic"
+  },
+  {
+    "name": "Codeine",
+    "aliases": [
+      "codeine",
+      "phensedyl",
+      "codipar",
+      "codeine phosphate"
+    ],
+    "use": "Mild–moderate pain; cough suppression",
+    "dosage": "15mg – 60mg per dose",
+    "timing": "With food or milk",
+    "frequency": "Every 4–6 hours as needed",
+    "precautions": "Dependence risk. Not for children <12. Avoid alcohol.",
+    "category": "Opioid / Cough Suppressant"
+  },
+  {
+    "name": "Rabeprazole",
+    "aliases": [
+      "rabeprazole",
+      "aciphex",
+      "razo",
+      "rablet",
+      "veloz",
+      "rabicip"
+    ],
+    "use": "GERD, peptic ulcers, H. pylori eradication",
+    "dosage": "10mg – 20mg per dose",
+    "timing": "Before breakfast",
+    "frequency": "Once or twice daily",
+    "precautions": "Long-term use — monitor Mg2+ and Vit B12.",
+    "category": "Proton Pump Inhibitor"
+  },
+  {
+    "name": "Esomeprazole",
+    "aliases": [
+      "esomeprazole",
+      "nexium",
+      "sompraz",
+      "esoz",
+      "raciper",
+      "esopral"
+    ],
+    "use": "GERD, erosive oesophagitis, peptic ulcers",
+    "dosage": "20mg – 40mg per dose",
+    "timing": "30–60 min before meals",
+    "frequency": "Once daily",
+    "precautions": "Long-term use reduces Mg2+ and B12. Bone fracture risk.",
+    "category": "Proton Pump Inhibitor"
+  },
+  {
+    "name": "Tamsulosin",
+    "aliases": [
+      "tamsulosin",
+      "flomax",
+      "urimax",
+      "contiflo",
+      "veltam"
+    ],
+    "use": "Benign prostatic hyperplasia (BPH) — improves urine flow",
+    "dosage": "0.2mg – 0.4mg per dose",
+    "timing": "30 minutes after same meal each day",
+    "frequency": "Once daily",
+    "precautions": "Postural hypotension — rise slowly. Inform ophthalmologist before eye surgery.",
+    "category": "Alpha Blocker"
+  },
+  {
+    "name": "Sildenafil",
+    "aliases": [
+      "sildenafil",
+      "viagra",
+      "manforce",
+      "caverta",
+      "suhagra",
+      "penegra"
+    ],
+    "use": "Erectile dysfunction; pulmonary arterial hypertension",
+    "dosage": "25mg – 100mg (ED); 20–80 mg (PAH)",
+    "timing": "30–60 min before activity (ED)",
+    "frequency": "Once daily max (ED)",
+    "precautions": "NEVER with nitrates — fatal hypotension. Avoid in severe heart/liver disease.",
+    "category": "PDE5 Inhibitor"
+  },
+  {
+    "name": "Calcium Carbonate",
+    "aliases": [
+      "calcium carbonate",
+      "shelcal",
+      "calcikind",
+      "calcimax",
+      "calcium",
+      "caltrate",
+      "oscal"
+    ],
+    "use": "Calcium supplementation, osteoporosis prevention, antacid",
+    "dosage": "500mg – 1500mg per dose",
+    "timing": "With food (improves absorption)",
+    "frequency": "Once or twice daily",
+    "precautions": "Space from levothyroxine/fluoroquinolones by 4 h. Constipation possible.",
+    "category": "Mineral Supplement"
+  },
+  {
+    "name": "Iron",
+    "aliases": [
+      "iron",
+      "ferrous sulfate",
+      "ferrous sulphate",
+      "fefol",
+      "feronia",
+      "autrin",
+      "hemfer",
+      "irospan"
+    ],
+    "use": "Iron-deficiency anaemia",
+    "dosage": "60mg – 200mg elemental iron per day",
+    "timing": "Empty stomach or with Vit C (enhances absorption)",
+    "frequency": "Once or twice daily",
+    "precautions": "Dark stools normal. Constipation common. Space from antacids/dairy by 2 h.",
+    "category": "Mineral Supplement"
+  },
+  {
+    "name": "Vitamin B12",
+    "aliases": [
+      "vitamin b12",
+      "cobalamin",
+      "methylcobalamin",
+      "mecobalamin",
+      "cobadex",
+      "methycobal",
+      "neurobion",
+      "vit b12"
+    ],
+    "use": "Vit B12 deficiency, peripheral neuropathy, megaloblastic anaemia",
+    "dosage": "500mcg – 1500mcg per dose",
+    "timing": "With or without food",
+    "frequency": "Once daily",
+    "precautions": "Generally safe. Injections for severe deficiency or malabsorption.",
+    "category": "Vitamin / Supplement"
+  },
+  {
+    "name": "Multivitamin",
+    "aliases": [
+      "multivitamin",
+      "revital",
+      "centrum",
+      "supradyn",
+      "becosules",
+      "poly",
+      "b complex",
+      "bcomplex"
+    ],
+    "use": "General nutritional supplementation, vitamin deficiency prevention",
+    "dosage": "1 tablet per dose",
+    "timing": "After food",
+    "frequency": "Once daily",
+    "precautions": "Do not exceed recommended dose. Certain vitamins toxic in excess (A, D, K, E).",
+    "category": "Vitamin / Supplement"
+  },
+  {
+    "name": "Naproxen",
+    "aliases": [
+      "naproxen",
+      "naprosyn",
+      "aleve",
+      "naprogesic",
+      "flanax"
+    ],
+    "use": "Pain, fever, inflammation — arthritis, menstrual cramps, tendinitis",
+    "dosage": "250mg – 500mg per dose",
+    "timing": "After food",
+    "frequency": "Twice daily",
+    "precautions": "GI irritation. Not with other NSAIDs. Avoid in heart/kidney disease.",
+    "category": "NSAID"
+  },
+  {
+    "name": "Etoricoxib",
+    "aliases": [
+      "etoricoxib",
+      "arcoxia",
+      "nucoxia",
+      "etosafe",
+      "etoshine"
+    ],
+    "use": "Arthritis, acute gout, dental pain, chronic musculoskeletal pain",
+    "dosage": "30mg – 120mg per dose",
+    "timing": "With or without food",
+    "frequency": "Once daily",
+    "precautions": "Higher cardiovascular risk than other NSAIDs. Avoid in heart disease.",
+    "category": "NSAID (COX-2 Inhibitor)"
+  },
+  {
+    "name": "Terbinafine",
+    "aliases": [
+      "terbinafine",
+      "lamisil",
+      "terbinaforce",
+      "terbicip",
+      "fungotek"
+    ],
+    "use": "Tinea (ringworm), athlete's foot, jock itch, onychomycosis (nail fungus)",
+    "dosage": "250mg oral; 1% cream",
+    "timing": "With or without food",
+    "frequency": "Once daily (oral); Twice daily (cream)",
+    "precautions": "Liver function tests for prolonged oral use. Skin rash risk.",
+    "category": "Antifungal"
+  },
+  {
+    "name": "Promethazine",
+    "aliases": [
+      "promethazine",
+      "phenergan",
+      "avomine",
+      "diphergan",
+      "prometha"
+    ],
+    "use": "Nausea, motion sickness, allergies, sedation",
+    "dosage": "10mg – 25mg per dose",
+    "timing": "With food",
+    "frequency": "Two to three times daily",
+    "precautions": "Strong sedation. Avoid alcohol and driving. Anticholinergic effects.",
+    "category": "Antihistamine / Antiemetic"
+  }
+]
